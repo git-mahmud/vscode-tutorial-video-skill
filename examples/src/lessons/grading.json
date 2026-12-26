@@ -1,0 +1,277 @@
+{
+ "file": "main.py",
+ "project": "python-tutorial",
+ "language": "Python",
+ "kicker": "# Python basics",
+ "duration": 59.75,
+ "captionsEnd": 59.75,
+ "captions": [
+  [
+   0.81,
+   "That's where elif comes in."
+  ],
+  [
+   2.89,
+   "Let's write a grading program."
+  ],
+  [
+   4.89,
+   "First, create a variable called marks and assign it 85."
+  ],
+  [
+   9.21,
+   "Now, write an if condition checking whether marks are greater than or equal to 90."
+  ],
+  [
+   14.41,
+   "If the condition is true, print Grade A+."
+  ],
+  [
+   18.26,
+   "Next, write elif and check whether marks are greater than or equal to 80."
+  ],
+  [
+   23.3,
+   "If this condition is true, print Grade A."
+  ],
+  [
+   26.66,
+   "Add another elif condition for marks greater than or equal to 70 and print Grade B."
+  ],
+  [
+   32.66,
+   "Finally, add an else block that prints Grade C."
+  ],
+  [
+   36.26,
+   "When we execute this program, the output will be Grade A."
+  ],
+  [
+   40.26,
+   "Why?"
+  ],
+  [
+   41.14,
+   "Because Python checks conditions from top to bottom."
+  ],
+  [
+   44.34,
+   "The first condition is false because 85 is not greater than or equal to 90."
+  ],
+  [
+   49.7,
+   "The second condition is true because 85 is greater than or equal to 80."
+  ],
+  [
+   54.86,
+   "Therefore, Python executes that block and skips the remaining conditions."
+  ]
+ ],
+ "titles": [
+  {
+   "t0": 0,
+   "t1": 2.7,
+   "title": "Grading Program"
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 59.75,
+   "ops": [
+    [
+     5.75,
+     8.05,
+     0,
+     "marks = 85"
+    ],
+    [
+     8.65,
+     8.66,
+     1,
+     "",
+     "enter"
+    ],
+    [
+     9.05,
+     9.06,
+     2,
+     "",
+     "enter"
+    ],
+    [
+     9.75,
+     13.55,
+     2,
+     "if marks >= 90:"
+    ],
+    [
+     14.25,
+     14.26,
+     3,
+     "    ",
+     "enter"
+    ],
+    [
+     15.65,
+     17.45,
+     3,
+     "print(\"Grade A+\")"
+    ],
+    [
+     18.35,
+     18.36,
+     4,
+     "",
+     "enter"
+    ],
+    [
+     18.95,
+     22.45,
+     4,
+     "elif marks >= 80:"
+    ],
+    [
+     23.25,
+     23.26,
+     5,
+     "    ",
+     "enter"
+    ],
+    [
+     24.55,
+     26.05,
+     5,
+     "print(\"Grade A\")"
+    ],
+    [
+     26.55,
+     26.56,
+     6,
+     "",
+     "enter"
+    ],
+    [
+     26.85,
+     30.35,
+     6,
+     "elif marks >= 70:"
+    ],
+    [
+     30.55,
+     30.56,
+     7,
+     "    ",
+     "enter"
+    ],
+    [
+     30.85,
+     32.05,
+     7,
+     "print(\"Grade B\")"
+    ],
+    [
+     32.65,
+     32.66,
+     8,
+     "",
+     "enter"
+    ],
+    [
+     33.45,
+     34.15,
+     8,
+     "else:"
+    ],
+    [
+     34.25,
+     34.26,
+     9,
+     "    ",
+     "enter"
+    ],
+    [
+     34.45,
+     35.65,
+     9,
+     "print(\"Grade C\")"
+    ]
+   ],
+   "overlays": [
+    {
+     "type": "card",
+     "t0": 40.35,
+     "t1": 44.25,
+     "text": "Checked **from top to bottom**",
+     "accent": "fn",
+     "x": 760,
+     "line": 2
+    },
+    {
+     "type": "highlight",
+     "t0": 44.55,
+     "t1": 59.75,
+     "from": 2,
+     "color": "red"
+    },
+    {
+     "type": "card",
+     "t0": 45.65,
+     "t1": 59.75,
+     "text": "`85 >= 90` is `False`",
+     "accent": "red",
+     "x": 700,
+     "line": 2
+    },
+    {
+     "type": "highlight",
+     "t0": 49.85,
+     "t1": 59.75,
+     "from": 4,
+     "color": "ok"
+    },
+    {
+     "type": "card",
+     "t0": 51.25,
+     "t1": 59.75,
+     "text": "`85 >= 80` is `True`",
+     "accent": "ok",
+     "x": 700,
+     "line": 4
+    },
+    {
+     "type": "highlight",
+     "t0": 55.55,
+     "t1": 59.75,
+     "from": 5,
+     "color": "ok"
+    },
+    {
+     "type": "dim",
+     "t": 57.55,
+     "from": 6,
+     "to": 9
+    },
+    {
+     "type": "card",
+     "t0": 57.55,
+     "t1": 59.75,
+     "text": "Remaining conditions are skipped",
+     "accent": "dim",
+     "x": 760,
+     "line": 7
+    }
+   ],
+   "runs": [
+    {
+     "click": 37.55,
+     "out": [
+      "Grade A"
+     ]
+    }
+   ],
+   "size": 36,
+   "lineHeight": 48
+  }
+ ]
+}

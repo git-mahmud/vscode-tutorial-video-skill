@@ -1,0 +1,206 @@
+{
+ "file": "main.py",
+ "project": "python-tutorial",
+ "language": "Python",
+ "kicker": "# Python basics",
+ "duration": 35.55,
+ "captionsEnd": 35.55,
+ "captions": [
+  [
+   0.1,
+   "Now let's look at comparison operators."
+  ],
+  [
+   2.39,
+   "Create two variables, A and B, and assign them 10 and 20."
+  ],
+  [
+   7.17,
+   "To check whether they're equal,"
+  ],
+  [
+   8.85,
+   "write print with a double equals comparison between A and B."
+  ],
+  [
+   13.17,
+   "To check whether they're different,"
+  ],
+  [
+   14.77,
+   "use the exclamation mark followed by an equal sign."
+  ],
+  [
+   18.06,
+   "We can also compare them using greater than and less than operators."
+  ],
+  [
+   22.06,
+   "For example, write print with a greater than sign between A and B."
+  ],
+  [
+   27.1,
+   "Then, write another print statement using the less than operator."
+  ],
+  [
+   30.86,
+   "Every comparison returns a boolean value, either true or false."
+  ]
+ ],
+ "titles": [
+  {
+   "t0": 0,
+   "t1": 2.7,
+   "title": "Comparison Operators"
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 35.55,
+   "ops": [
+    [
+     3.85,
+     4.85,
+     0,
+     "a = 10"
+    ],
+    [
+     5.05,
+     5.06,
+     1,
+     "",
+     "enter"
+    ],
+    [
+     5.45,
+     6.45,
+     1,
+     "b = 20"
+    ],
+    [
+     7.55,
+     7.56,
+     2,
+     "",
+     "enter"
+    ],
+    [
+     8.15,
+     8.16,
+     3,
+     "",
+     "enter"
+    ],
+    [
+     8.9,
+     12.15,
+     3,
+     "print(a == b)"
+    ],
+    [
+     13.55,
+     13.56,
+     4,
+     "",
+     "enter"
+    ],
+    [
+     14.35,
+     16.95,
+     4,
+     "print(a != b)"
+    ],
+    [
+     22.15,
+     22.16,
+     5,
+     "",
+     "enter"
+    ],
+    [
+     23.05,
+     25.85,
+     5,
+     "print(a > b)"
+    ],
+    [
+     26.95,
+     26.96,
+     6,
+     "",
+     "enter"
+    ],
+    [
+     27.45,
+     29.75,
+     6,
+     "print(a < b)"
+    ]
+   ],
+   "overlays": [
+    {
+     "type": "card",
+     "t0": 9.95,
+     "t1": 17.95,
+     "text": "`==`  equal to",
+     "accent": "teal",
+     "x": 820,
+     "line": 3,
+     "w": 470
+    },
+    {
+     "type": "card",
+     "t0": 14.95,
+     "t1": 17.95,
+     "text": "`!=`  not equal to",
+     "accent": "teal",
+     "x": 820,
+     "y": 330,
+     "w": 470
+    },
+    {
+     "type": "card",
+     "t0": 19.45,
+     "t1": 30.75,
+     "text": "`>`  greater than",
+     "accent": "teal",
+     "x": 820,
+     "line": 3,
+     "w": 470
+    },
+    {
+     "type": "card",
+     "t0": 20.35,
+     "t1": 30.75,
+     "text": "`<`  less than",
+     "accent": "teal",
+     "x": 820,
+     "y": 330,
+     "w": 470
+    },
+    {
+     "type": "card",
+     "t0": 32.45,
+     "t1": 35.55,
+     "text": "Every comparison returns a **boolean**\n`True` or `False`",
+     "accent": "blue",
+     "x": 820,
+     "line": 2,
+     "w": 560
+    }
+   ],
+   "runs": [
+    {
+     "click": 31.9,
+     "out": [
+      "False",
+      "True",
+      "False",
+      "True"
+     ]
+    }
+   ]
+  }
+ ]
+}

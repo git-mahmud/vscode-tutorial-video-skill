@@ -1,0 +1,242 @@
+{
+ "file": "main.py",
+ "project": "python-tutorial",
+ "language": "Python",
+ "kicker": "# Python basics",
+ "duration": 60.7,
+ "captionsEnd": 60.7,
+ "captions": [
+  [
+   0.1,
+   "Now let's understand conditional statements."
+  ],
+  [
+   2.98,
+   "Conditions allow our programs to make decisions based on different situations."
+  ],
+  [
+   7.54,
+   "Python uses if, elif, and else."
+  ],
+  [
+   11.22,
+   "Let's start with a simple example."
+  ],
+  [
+   13.3,
+   "Create a variable called age and assign it 20."
+  ],
+  [
+   16.74,
+   "Now, on the next line, write the keyword if"
+  ],
+  [
+   19.86,
+   "followed by age greater than or equal to 18,"
+  ],
+  [
+   23.54,
+   "and finish the condition with a colon."
+  ],
+  [
+   25.62,
+   "Move to the next line and press the tab key or use four spaces for indentation."
+  ],
+  [
+   30.98,
+   "Inside the indented block, write a print statement displaying \"You are an adult\"."
+  ],
+  [
+   36.34,
+   "Now, move back to the original indentation level and write else followed by a colon."
+  ],
+  [
+   41.86,
+   "Inside this block, write another print statement displaying \"You are not an adult\"."
+  ],
+  [
+   47.23,
+   "Let's understand the execution."
+  ],
+  [
+   49.23,
+   "Python first checks whether age is greater than or equal to 18."
+  ],
+  [
+   53.75,
+   "If the condition is true, it executes the first print statement."
+  ],
+  [
+   57.75,
+   "Otherwise, it executes the else block."
+  ]
+ ],
+ "titles": [
+  {
+   "t0": 0,
+   "t1": 2.7,
+   "title": "Conditional Statements"
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 60.7,
+   "ops": [
+    [
+     13.55,
+     15.85,
+     0,
+     "age = 20"
+    ],
+    [
+     16.95,
+     16.96,
+     1,
+     "",
+     "enter"
+    ],
+    [
+     17.55,
+     17.56,
+     2,
+     "",
+     "enter"
+    ],
+    [
+     18.55,
+     19.55,
+     2,
+     "if "
+    ],
+    [
+     20.65,
+     21.05,
+     2,
+     "age"
+    ],
+    [
+     21.25,
+     22.95,
+     2,
+     " >= 18"
+    ],
+    [
+     24.85,
+     25.05,
+     2,
+     ":"
+    ],
+    [
+     26.25,
+     26.26,
+     3,
+     "",
+     "enter"
+    ],
+    [
+     27.65,
+     27.7,
+     3,
+     "    "
+    ],
+    [
+     32.55,
+     35.45,
+     3,
+     "print(\"You are an adult\")"
+    ],
+    [
+     36.85,
+     36.86,
+     4,
+     "",
+     "enter"
+    ],
+    [
+     39.45,
+     41.05,
+     4,
+     "else:"
+    ],
+    [
+     41.9,
+     41.91,
+     5,
+     "    ",
+     "enter"
+    ],
+    [
+     43.15,
+     46.25,
+     5,
+     "print(\"You are not an adult\")"
+    ]
+   ],
+   "overlays": [
+    {
+     "type": "card",
+     "t0": 3.15,
+     "t1": 11.15,
+     "text": "**if**, **elif** and **else** let a program make decisions",
+     "accent": "fn",
+     "line": 2
+    },
+    {
+     "type": "card",
+     "t0": 27.15,
+     "t1": 30.95,
+     "text": "Press **Tab** or type **4 spaces**",
+     "accent": "teal",
+     "x": 256,
+     "line": 4
+    },
+    {
+     "type": "highlight",
+     "t0": 49.35,
+     "t1": 60.65,
+     "from": 2,
+     "color": "fn"
+    },
+    {
+     "type": "card",
+     "t0": 50.55,
+     "t1": 60.55,
+     "text": "`20 >= 18` is `True`",
+     "accent": "fn",
+     "x": 620,
+     "line": 2
+    },
+    {
+     "type": "highlight",
+     "t0": 55.45,
+     "t1": 57.75,
+     "from": 3,
+     "color": "ok"
+    },
+    {
+     "type": "highlight",
+     "t0": 57.95,
+     "t1": 60.65,
+     "from": 4,
+     "color": "red",
+     "to": 5
+    },
+    {
+     "type": "dim",
+     "t": 57.95,
+     "from": 4,
+     "to": 5
+    }
+   ],
+   "runs": [
+    {
+     "click": 56.05,
+     "out": [
+      "You are an adult"
+     ]
+    }
+   ]
+  }
+ ]
+}
