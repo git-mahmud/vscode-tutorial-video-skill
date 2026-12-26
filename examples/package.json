@@ -1,0 +1,22 @@
+{
+  "name": "vscode-tutorial-skill-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Four Python lessons built with the vscode-coding-tutorial-video skill",
+  "scripts": {
+    "fonts": "node scripts/copy-fonts.mjs",
+    "studio": "npm run fonts && remotion studio src/index.ts",
+    "render:assignment": "node scripts/render-lesson.mjs assignment",
+    "render:comparison": "node scripts/render-lesson.mjs comparison",
+    "render:conditions": "node scripts/render-lesson.mjs conditions",
+    "render:grading": "node scripts/render-lesson.mjs grading"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.0.0",
+    "@fontsource/jetbrains-mono": "^5.0.0",
+    "@remotion/cli": "^4.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.0"
+  }
+}
