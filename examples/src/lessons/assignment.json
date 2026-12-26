@@ -1,0 +1,150 @@
+{
+ "file": "main.py",
+ "project": "python-tutorial",
+ "language": "Python",
+ "kicker": "# Python basics",
+ "duration": 29.4,
+ "captionsEnd": 29.4,
+ "captions": [
+  [
+   0.24,
+   "Now let's look at assignment operators."
+  ],
+  [
+   2.64,
+   "Suppose we create a variable called count and assign it the value 10."
+  ],
+  [
+   6.96,
+   "On the next line, write count equals count plus 20."
+  ],
+  [
+   11.04,
+   "This takes the previous value of count, adds 20,"
+  ],
+  [
+   14.4,
+   "and stores the new result back inside the same variable."
+  ],
+  [
+   17.76,
+   "Python provides a shorter way to write this."
+  ],
+  [
+   20.4,
+   "Instead of writing count equals count plus 20,"
+  ],
+  [
+   23.36,
+   "simply write count plus equals 20."
+  ],
+  [
+   26.32,
+   "Both approaches produce exactly the same result."
+  ]
+ ],
+ "titles": [
+  {
+   "t0": 0,
+   "t1": 2.7,
+   "title": "Assignment Operators"
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 29.4,
+   "ops": [
+    [
+     3.7,
+     6.5,
+     0,
+     "count = 10"
+    ],
+    [
+     7.4,
+     7.41,
+     1,
+     "",
+     "enter"
+    ],
+    [
+     8.15,
+     10.7,
+     1,
+     "count = count + 20"
+    ],
+    [
+     23.45,
+     23.46,
+     1,
+     "",
+     "clear"
+    ],
+    [
+     23.9,
+     25.8,
+     1,
+     "count += 20"
+    ]
+   ],
+   "overlays": [
+    {
+     "type": "flow",
+     "t0": 11.2,
+     "t1": 17.6,
+     "line": 3,
+     "steps": [
+      {
+       "t": 11.6,
+       "value": "10",
+       "label": "previous value"
+      },
+      {
+       "t": 13.3,
+       "value": "+ 20",
+       "label": "add"
+      },
+      {
+       "t": 14.6,
+       "value": "30",
+       "label": "new value",
+       "color": "teal"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "t0": 17.9,
+     "t1": 20.3,
+     "text": "There is a shorter way",
+     "accent": "teal",
+     "line": 3
+    },
+    {
+     "type": "highlight",
+     "t0": 20.6,
+     "t1": 23.4,
+     "from": 1,
+     "color": "fn"
+    },
+    {
+     "type": "highlight",
+     "t0": 23.9,
+     "t1": 29.4,
+     "from": 1,
+     "color": "teal"
+    },
+    {
+     "type": "card",
+     "t0": 26.4,
+     "t1": 29.4,
+     "text": "Same result: `count` is `30`",
+     "accent": "teal",
+     "line": 3
+    }
+   ],
+   "runs": []
+  }
+ ]
+}
